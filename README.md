@@ -23,7 +23,7 @@ The application is composed of a frontend, two independent backend services, and
 
 ### High-Level Architecture
 
-![alt text](ArchitectureFlowChart.jpeg)
+![alt text](ArchitectureFlowchart.jpeg)
 
 ### Main Components
 
