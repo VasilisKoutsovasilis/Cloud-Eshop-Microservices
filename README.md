@@ -287,10 +287,6 @@ The main tables are:
 
 The repository includes SQL initialization scripts for both databases.
 
-## Security and Known Limitations
-
-This repository is configured as a local development/demo application. A few areas should be addressed before production deployment:
-
 ## License
 
 This project includes a [LICENSE](LICENSE) file. Please refer to it for the applicable licensing terms.
